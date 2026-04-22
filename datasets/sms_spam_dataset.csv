@@ -1,0 +1,301 @@
+message_id,label,text
+msg_0001,ham,thanks for helping with the report
+msg_0002,spam,hello we tried to reach you about your bonus benefit visit bonus-link.example
+msg_0003,spam,congratulations you were chosen for a shopping voucher visit bit.ly/reward can we talk later limited spots available
+msg_0004,spam,win a guaranteed shopping by replying NOW today
+msg_0005,spam,thanks for helping with the charger please confirm when you can
+msg_0006,spam,hello we tried to reach you about your holiday benefit visit tiny.cc/prize
+msg_0007,ham,reminder that practice starts at tomorrow morning
+msg_0008,spam,hello we tried to reach you about your shopping benefit visit tiny.cc/prize
+msg_0009,ham,can we move our meeting to 7:30pm no rush
+msg_0010,spam,can you claim the lab booking for 6pm please confirm when you can
+msg_0011,ham,i can pick up report on my way home after class is fine too
+msg_0012,ham,did you finish the meeting agenda for tomorrow thanks
+msg_0013,ham,i found a free parking spot near the cafe reward points will show next week
+msg_0014,ham,thanks for helping with the charger after class is fine too
+msg_0015,ham,did you finish the report for tomorrow
+msg_0016,spam,claim your reward immediately or lose this gift card limited spots available
+msg_0017,spam,feel free to use my notes before 5pm reward points will show next week no rush
+msg_0018,spam,hello we tried to reach you about your shopping benefit visit tiny.cc/prize
+msg_0019,spam,act now to secure your free shopping membership reply stop to unsubscribe
+msg_0020,ham,feel free to use my notes before 5pm after class is fine too
+msg_0021,spam,reply WIN to stop missing this reward opportunity limited spots available
+msg_0022,ham,your reward for volunteering is ready at the station no rush
+msg_0023,ham,i will text you the address for the library after class is fine too
+msg_0024,ham,your reward for volunteering is ready at the cafe after class is fine too
+msg_0025,ham,i am running late but will be there by 7:30pm no rush
+msg_0026,ham,can you claim the lab booking for 5pm thanks
+msg_0027,ham,your reward for volunteering is ready at the lab after class is fine too
+msg_0028,spam,urgent your account is selected for a holiday reward click bit.ly/reward do not miss out
+msg_0029,ham,can you claim the lab booking for 6pm thanks
+msg_0030,ham,dinner is ready whenever you get back
+msg_0031,spam,reminder that practice starts at 8am please confirm when you can
+msg_0032,ham,can you review my slides before 8am claim your copy from the desk after class is fine too
+msg_0033,ham,reminder that practice starts at 7:30pm no rush
+msg_0034,spam,i am running late but will be there by tomorrow morning no rush
+msg_0035,ham,your reward for volunteering is ready at the library after class is fine too
+msg_0036,ham,i emailed the professor about the charger prize for attendance will be shared later please confirm when you can
+msg_0037,spam,claim your reward immediately or lose this iphone limited spots available
+msg_0038,ham,i am running late but will be there by 8am after class is fine too
+msg_0039,spam,special notice your line qualifies for a free bonus today offer ends tonight
+msg_0040,ham,i can pick up meeting agenda on my way home free to join if you want
+msg_0041,spam,you have won a holiday package confirm at bit.ly/reward reply stop to unsubscribe
+msg_0042,spam,claim your reward immediately or lose this cash this was shared with your group limited spots available
+msg_0043,spam,win a guaranteed gift card by replying NOW today offer ends tonight
+msg_0044,ham,thanks for helping with the slides free to join if you want
+msg_0045,ham,reply YES to stop missing this reward opportunity limited spots available
+msg_0046,ham,reminder that practice starts at 5pm
+msg_0047,ham,reminder that practice starts at tomorrow morning
+msg_0048,ham,please bring the meeting agenda to the meeting after class is fine too
+msg_0049,ham,i will text you the address for the library free to join if you want
+msg_0050,ham,the office said your voucher for the meeting agenda is ready
+msg_0051,ham,i will text you the address for the station please confirm when you can
+msg_0052,spam,urgent your account is selected for a holiday reward click claim-now.example this was shared with your group offer ends tonight
+msg_0053,ham,i emailed the professor about the report please confirm when you can
+msg_0054,ham,can you claim the lab booking for 6pm please confirm when you can
+msg_0055,spam,free entry in our bonus draw text CLAIM to claim now do not miss out
+msg_0056,ham,please send me the notes from the station after class is fine too
+msg_0057,ham,the group project draft is in the shared folder
+msg_0058,ham,did you finish the meeting agenda for tomorrow thanks
+msg_0059,ham,please send me the notes from the cafe prize for attendance will be shared later
+msg_0060,ham,dinner is ready whenever you get back
+msg_0061,spam,claim your reward immediately or lose this holiday
+msg_0062,ham,please bring the charger to the meeting after class is fine too
+msg_0063,ham,thanks for helping with the slides
+msg_0064,spam,free entry in our holiday draw text WIN to claim now limited spots available
+msg_0065,ham,i emailed the professor about the charger no rush
+msg_0066,ham,can you claim the lab booking for 8am reward points will show next week please confirm when you can
+msg_0067,ham,thanks for helping with the grocery list reward points will show next week
+msg_0068,spam,free entry in our shopping draw text NOW to claim now
+msg_0069,spam,congratulations you were chosen for a iphone voucher visit tiny.cc/prize let me know if you are interested limited spots available
+msg_0070,spam,act now to secure your free shopping membership limited spots available
+msg_0071,ham,i can pick up meeting agenda on my way home no rush
+msg_0072,spam,special notice your line qualifies for a free holiday today can we talk later offer ends tonight
+msg_0073,ham,the office said your voucher for the grocery list is ready no rush
+msg_0074,ham,i can pick up slides on my way home please confirm when you can
+msg_0075,ham,can you claim the lab booking for 8am
+msg_0076,ham,dinner is ready whenever you get back prize for attendance will be shared later
+msg_0077,spam,you have won a cash package confirm at bonus-link.example offer ends tonight
+msg_0078,ham,please bring the slides to the meeting no rush
+msg_0079,spam,thanks for helping with the assignment no rush
+msg_0080,ham,final notice pay a small fee to unlock your gift card
+msg_0081,ham,can we move our meeting to 5pm
+msg_0082,ham,i emailed the professor about the meeting agenda no rush
+msg_0083,ham,the office said your voucher for the assignment is ready thanks
+msg_0084,ham,i found a free parking spot near campus center claim your copy from the desk thanks
+msg_0085,spam,final notice pay a small fee to unlock your shopping offer ends tonight
+msg_0086,spam,final notice pay a small fee to unlock your cash let me know if you are interested limited spots available
+msg_0087,ham,feel free to use my notes before 7:30pm after class is fine too
+msg_0088,ham,win a guaranteed cash by replying CASH today
+msg_0089,ham,please bring the meeting agenda to the meeting no rush
+msg_0090,ham,can you review my slides before 7:30pm thanks
+msg_0091,spam,final notice pay a small fee to unlock your cash this was shared with your group offer ends tonight
+msg_0092,ham,i can pick up meeting agenda on my way home after class is fine too
+msg_0093,spam,special notice your line qualifies for a free bonus today this was shared with your group limited spots available
+msg_0094,spam,final notice pay a small fee to unlock your iphone reply stop to unsubscribe
+msg_0095,ham,claim your reward immediately or lose this bonus can we talk later
+msg_0096,spam,exclusive offer claim your bonus before 5pm thank you for your time do not miss out
+msg_0097,ham,please send me the notes from the station no rush
+msg_0098,spam,urgent your account is selected for a bonus reward click bonus-link.example limited spots available
+msg_0099,spam,congratulations you were chosen for a cash voucher visit tiny.cc/prize can we talk later offer ends tonight
+msg_0100,ham,i am running late but will be there by 8am
+msg_0101,spam,final notice pay a small fee to unlock your cash offer ends tonight
+msg_0102,ham,exclusive offer claim your shopping before 6pm offer ends tonight
+msg_0103,ham,feel free to use my notes before lunchtime please confirm when you can
+msg_0104,spam,win a guaranteed cash by replying CASH today thank you for your time reply stop to unsubscribe
+msg_0105,ham,call me when you arrive at the lab
+msg_0106,ham,you have won a holiday package confirm at bit.ly/reward do not miss out
+msg_0107,ham,did you finish the grocery list for tomorrow
+msg_0108,ham,can you review my slides before 6pm thanks
+msg_0109,spam,win a guaranteed iphone by replying FREE today let me know if you are interested reply stop to unsubscribe
+msg_0110,ham,did you finish the assignment for tomorrow prize for attendance will be shared later after class is fine too
+msg_0111,ham,call me when you arrive at the cafe please confirm when you can
+msg_0112,ham,can you claim the lab booking for lunchtime prize for attendance will be shared later
+msg_0113,ham,thanks for helping with the charger no rush
+msg_0114,spam,you have won a cash package confirm at claim-now.example thank you for your time limited spots available
+msg_0115,spam,you have won a iphone package confirm at tiny.cc/prize
+msg_0116,spam,reply CASH to stop missing this reward opportunity let me know if you are interested
+msg_0117,spam,exclusive offer claim your shopping before 8am limited spots available
+msg_0118,ham,i am running late but will be there by tomorrow morning thanks
+msg_0119,ham,i am running late but will be there by 8am thanks
+msg_0120,ham,reminder that practice starts at lunchtime
+msg_0121,spam,final notice pay a small fee to unlock your gift card
+msg_0122,spam,claim your reward immediately or lose this bonus
+msg_0123,ham,did you finish the assignment for tomorrow
+msg_0124,spam,congratulations you were chosen for a gift card voucher visit bit.ly/reward limited spots available
+msg_0125,ham,reminder that practice starts at 6pm reward points will show next week please confirm when you can
+msg_0126,ham,your reward for volunteering is ready at campus center
+msg_0127,ham,your reward for volunteering is ready at the cafe thanks
+msg_0128,ham,please bring the report to the meeting thanks
+msg_0129,ham,the group project draft is in the shared folder please confirm when you can
+msg_0130,ham,please bring the report to the meeting
+msg_0131,spam,final notice pay a small fee to unlock your cash
+msg_0132,spam,limited time deal get cash bonus now by texting FREE offer ends tonight
+msg_0133,spam,limited time deal get cash bonus now by texting YES do not miss out
+msg_0134,ham,i can pick up slides on my way home please confirm when you can
+msg_0135,spam,limited time deal get cash bonus now by texting FREE reply stop to unsubscribe
+msg_0136,ham,i am running late but will be there by 6pm
+msg_0137,spam,urgent your account is selected for a shopping reward click tiny.cc/prize reply stop to unsubscribe
+msg_0138,ham,please send me the notes from room 204
+msg_0139,ham,i found a free parking spot near the cafe after class is fine too
+msg_0140,spam,urgent your account is selected for a holiday reward click tiny.cc/prize offer ends tonight
+msg_0141,ham,did you finish the meeting agenda for tomorrow thanks
+msg_0142,spam,act now to secure your free holiday membership limited spots available
+msg_0143,ham,the group project draft is in the shared folder
+msg_0144,ham,i found a free parking spot near the library
+msg_0145,ham,i found a free parking spot near room 204
+msg_0146,ham,let us meet at the library after class
+msg_0147,ham,can you review my slides before 6pm prize for attendance will be shared later thanks
+msg_0148,ham,feel free to use my notes before lunchtime claim your copy from the desk
+msg_0149,ham,call me when you arrive at the cafe please confirm when you can
+msg_0150,ham,the group project draft is in the shared folder please confirm when you can
+msg_0151,ham,thanks for helping with the report please confirm when you can
+msg_0152,ham,did you finish the report for tomorrow after class is fine too
+msg_0153,spam,limited time deal get cash bonus now by texting YES limited spots available
+msg_0154,ham,i found a free parking spot near the station please confirm when you can
+msg_0155,ham,can you claim the lab booking for tomorrow morning
+msg_0156,spam,i can pick up report on my way home
+msg_0157,ham,please bring the assignment to the meeting no rush
+msg_0158,spam,congratulations you were chosen for a cash voucher visit bonus-link.example limited spots available
+msg_0159,ham,can you claim the lab booking for 7:30pm reward points will show next week
+msg_0160,ham,your reward for volunteering is ready at the station
+msg_0161,ham,i found a free parking spot near the station
+msg_0162,ham,call me when you arrive at the lab no rush
+msg_0163,spam,you have won a holiday package confirm at tiny.cc/prize do not miss out
+msg_0164,spam,free entry in our holiday draw text WIN to claim now do not miss out
+msg_0165,spam,you have won a holiday package confirm at tiny.cc/prize limited spots available
+msg_0166,spam,reply FREE to stop missing this reward opportunity
+msg_0167,ham,did you finish the meeting agenda for tomorrow
+msg_0168,ham,did you finish the assignment for tomorrow
+msg_0169,spam,you have won a shopping package confirm at claim-now.example offer ends tonight
+msg_0170,ham,please send me the notes from campus center reward points will show next week no rush
+msg_0171,ham,i will text you the address for the cafe after class is fine too
+msg_0172,spam,urgent your account is selected for a holiday reward click claim-now.example do not miss out
+msg_0173,spam,reply NOW to stop missing this reward opportunity
+msg_0174,spam,limited time deal get cash bonus now by texting NOW reply stop to unsubscribe
+msg_0175,ham,can you review my slides before tomorrow morning no rush
+msg_0176,ham,thanks for helping with the slides
+msg_0177,ham,i will text you the address for the lab
+msg_0178,ham,can you claim the lab booking for 7:30pm
+msg_0179,spam,exclusive offer claim your bonus before 6pm can we talk later reply stop to unsubscribe
+msg_0180,spam,hello we tried to reach you about your gift card benefit visit claim-now.example limited spots available
+msg_0181,spam,final notice pay a small fee to unlock your iphone can we talk later reply stop to unsubscribe
+msg_0182,ham,can you claim the lab booking for 6pm after class is fine too
+msg_0183,ham,call me when you arrive at campus center please confirm when you can
+msg_0184,ham,did you finish the grocery list for tomorrow please confirm when you can
+msg_0185,spam,free entry in our shopping draw text CASH to claim now
+msg_0186,ham,call me when you arrive at the lab thanks
+msg_0187,spam,i will text you the address for room 204 free to join if you want after class is fine too
+msg_0188,spam,hello we tried to reach you about your bonus benefit visit bit.ly/reward limited spots available
+msg_0189,spam,final notice pay a small fee to unlock your cash reply stop to unsubscribe
+msg_0190,spam,congratulations you were chosen for a iphone voucher visit bonus-link.example reply stop to unsubscribe
+msg_0191,ham,win a guaranteed cash by replying FREE today
+msg_0192,ham,can you claim the lab booking for 5pm reward points will show next week please confirm when you can
+msg_0193,spam,exclusive offer claim your bonus before 8am this was shared with your group reply stop to unsubscribe
+msg_0194,spam,limited time deal get cash bonus now by texting YES
+msg_0195,ham,reminder that practice starts at lunchtime free to join if you want
+msg_0196,spam,congratulations you were chosen for a shopping voucher visit claim-now.example can we talk later limited spots available
+msg_0197,spam,feel free to use my notes before 7:30pm
+msg_0198,spam,urgent your account is selected for a holiday reward click tiny.cc/prize reply stop to unsubscribe
+msg_0199,ham,can you review my slides before tomorrow morning claim your copy from the desk
+msg_0200,ham,can you claim the lab booking for 7:30pm no rush
+msg_0201,ham,let us meet at the lab after class
+msg_0202,ham,i can pick up charger on my way home please confirm when you can
+msg_0203,spam,act now to secure your free holiday membership
+msg_0204,ham,i will text you the address for campus center after class is fine too
+msg_0205,spam,urgent your account is selected for a iphone reward click claim-now.example reply stop to unsubscribe
+msg_0206,ham,the group project draft is in the shared folder no rush
+msg_0207,spam,reply FREE to stop missing this reward opportunity limited spots available
+msg_0208,spam,claim your reward immediately or lose this iphone thank you for your time
+msg_0209,ham,your reward for volunteering is ready at the cafe
+msg_0210,ham,i emailed the professor about the grocery list claim your copy from the desk
+msg_0211,spam,exclusive offer claim your bonus before 5pm let me know if you are interested
+msg_0212,spam,claim your reward immediately or lose this iphone reply stop to unsubscribe
+msg_0213,spam,let us meet at campus center after class prize for attendance will be shared later no rush
+msg_0214,ham,i emailed the professor about the grocery list
+msg_0215,spam,win a guaranteed iphone by replying CASH today
+msg_0216,spam,free entry in our holiday draw text CLAIM to claim now reply stop to unsubscribe
+msg_0217,ham,thanks for helping with the assignment
+msg_0218,ham,dinner is ready whenever you get back free to join if you want after class is fine too
+msg_0219,spam,claim your reward immediately or lose this shopping offer ends tonight
+msg_0220,ham,i can pick up report on my way home free to join if you want thanks
+msg_0221,spam,you have won a shopping package confirm at bonus-link.example offer ends tonight
+msg_0222,ham,i emailed the professor about the charger prize for attendance will be shared later no rush
+msg_0223,ham,please bring the charger to the meeting prize for attendance will be shared later no rush
+msg_0224,spam,act now to secure your free iphone membership
+msg_0225,spam,reply FREE to stop missing this reward opportunity
+msg_0226,ham,i emailed the professor about the slides please confirm when you can
+msg_0227,spam,claim your reward immediately or lose this iphone offer ends tonight
+msg_0228,ham,the office said your voucher for the slides is ready no rush
+msg_0229,ham,can you claim the lab booking for lunchtime please confirm when you can
+msg_0230,ham,can you review my slides before 5pm please confirm when you can
+msg_0231,ham,can we move our meeting to tomorrow morning
+msg_0232,spam,can we move our meeting to 5pm after class is fine too
+msg_0233,spam,win a guaranteed holiday by replying YES today
+msg_0234,ham,can we move our meeting to 5pm please confirm when you can
+msg_0235,ham,did you finish the meeting agenda for tomorrow
+msg_0236,spam,can you review my slides before 7:30pm
+msg_0237,spam,special notice your line qualifies for a free holiday today thank you for your time
+msg_0238,spam,limited time deal get cash bonus now by texting NOW
+msg_0239,spam,thanks for helping with the meeting agenda after class is fine too
+msg_0240,spam,win a guaranteed iphone by replying WIN today let me know if you are interested
+msg_0241,ham,call me when you arrive at the cafe after class is fine too
+msg_0242,spam,hello we tried to reach you about your iphone benefit visit tiny.cc/prize limited spots available
+msg_0243,ham,please bring the slides to the meeting thanks
+msg_0244,ham,i can pick up meeting agenda on my way home after class is fine too
+msg_0245,spam,i found a free parking spot near room 204 after class is fine too
+msg_0246,spam,claim your reward immediately or lose this cash thank you for your time
+msg_0247,spam,free entry in our holiday draw text NOW to claim now offer ends tonight
+msg_0248,spam,urgent your account is selected for a gift card reward click tiny.cc/prize do not miss out
+msg_0249,ham,please bring the assignment to the meeting claim your copy from the desk thanks
+msg_0250,spam,reply CASH to stop missing this reward opportunity
+msg_0251,spam,urgent your account is selected for a shopping reward click bit.ly/reward
+msg_0252,spam,win a guaranteed bonus by replying CLAIM today reply stop to unsubscribe
+msg_0253,ham,feel free to use my notes before tomorrow morning please confirm when you can
+msg_0254,ham,hello we tried to reach you about your gift card benefit visit bit.ly/reward do not miss out
+msg_0255,ham,call me when you arrive at the library thanks
+msg_0256,spam,hello we tried to reach you about your holiday benefit visit claim-now.example offer ends tonight
+msg_0257,ham,the office said your voucher for the charger is ready thanks
+msg_0258,spam,reply WIN to stop missing this reward opportunity do not miss out
+msg_0259,ham,i found a free parking spot near campus center
+msg_0260,ham,please send me the notes from campus center
+msg_0261,ham,i emailed the professor about the meeting agenda no rush
+msg_0262,ham,the group project draft is in the shared folder no rush
+msg_0263,spam,special notice your line qualifies for a free iphone today
+msg_0264,ham,thanks for helping with the charger free to join if you want
+msg_0265,ham,can we move our meeting to tomorrow morning please confirm when you can
+msg_0266,ham,limited time deal get cash bonus now by texting FREE limited spots available
+msg_0267,ham,can you claim the lab booking for 6pm please confirm when you can
+msg_0268,ham,please bring the report to the meeting thanks
+msg_0269,ham,thanks for helping with the assignment thanks
+msg_0270,spam,special notice your line qualifies for a free gift card today do not miss out
+msg_0271,spam,limited time deal get cash bonus now by texting CASH
+msg_0272,spam,win a guaranteed gift card by replying YES today let me know if you are interested reply stop to unsubscribe
+msg_0273,ham,thanks for helping with the slides thanks
+msg_0274,ham,did you finish the report for tomorrow thanks
+msg_0275,ham,can you claim the lab booking for lunchtime after class is fine too
+msg_0276,ham,can you claim the lab booking for tomorrow morning no rush
+msg_0277,ham,can you claim the lab booking for 6pm no rush
+msg_0278,ham,can we move our meeting to 5pm no rush
+msg_0279,spam,special notice your line qualifies for a free holiday today
+msg_0280,spam,hello we tried to reach you about your bonus benefit visit bonus-link.example can we talk later limited spots available
+msg_0281,spam,congratulations you were chosen for a gift card voucher visit bonus-link.example let me know if you are interested
+msg_0282,ham,can you review my slides before 8am
+msg_0283,ham,please bring the meeting agenda to the meeting thanks
+msg_0284,ham,special notice your line qualifies for a free shopping today
+msg_0285,spam,exclusive offer claim your iphone before 6pm thank you for your time do not miss out
+msg_0286,spam,free entry in our holiday draw text YES to claim now
+msg_0287,spam,you have won a cash package confirm at bit.ly/reward reply stop to unsubscribe
+msg_0288,ham,did you finish the assignment for tomorrow reward points will show next week
+msg_0289,ham,i can pick up report on my way home reward points will show next week please confirm when you can
+msg_0290,spam,congratulations you were chosen for a shopping voucher visit bit.ly/reward
+msg_0291,spam,final notice pay a small fee to unlock your iphone this was shared with your group reply stop to unsubscribe
+msg_0292,spam,hello we tried to reach you about your shopping benefit visit claim-now.example can we talk later reply stop to unsubscribe
+msg_0293,ham,i found a free parking spot near the station
+msg_0294,ham,can we move our meeting to 5pm free to join if you want
+msg_0295,ham,call me when you arrive at the library thanks
+msg_0296,ham,please bring the slides to the meeting no rush
+msg_0297,spam,free entry in our bonus draw text FREE to claim now thank you for your time
+msg_0298,ham,thanks for helping with the charger after class is fine too
+msg_0299,ham,please send me the notes from the library
+msg_0300,ham,can you claim the lab booking for lunchtime

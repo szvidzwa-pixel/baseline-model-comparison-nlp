@@ -1,0 +1,5 @@
+text,predicted_label,spam_probability
+free cash reward available now text CLAIM to win,spam,0.8971
+can you send the project update before class,ham,0.0452
+urgent claim your shopping voucher immediately,spam,0.9228
+i left the charger on your desk,ham,0.1331

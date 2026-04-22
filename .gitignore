@@ -1,0 +1,28 @@
+.env
+.env.example
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# keep the repo focused on the NLP homework project
+.mplconfig/
+Alpha Health Services Case Study.pptx
+alpha_case_dashboard.png
+alpha_employee_risk_pie.png
+config/
+data/
+make_alpha_case_ppt.py
+pdf_pages/
+reports/morning_brief_*.md
+reports/shalom_resume_rewrite_analytics.md
+sage
+src/jarvis/
+tmp_downloads_test/
+
+# project outputs generated locally
+outputs/model/*.joblib

@@ -1,0 +1,7 @@
+{
+  "row_count": 300,
+  "ham_count": 176,
+  "spam_count": 124,
+  "spam_rate": 0.4133,
+  "avg_text_length": 66.09
+}

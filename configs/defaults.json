@@ -1,0 +1,22 @@
+{
+  "random_seed": 42,
+  "test_size": 0.25,
+  "selection_metric": "f1",
+  "dataset_path": "datasets/sms_spam_dataset.csv",
+  "outputs_dir": "outputs",
+  "tfidf": {
+    "ngram_range": [1, 2],
+    "max_features": 2500,
+    "min_df": 1,
+    "sublinear_tf": true
+  },
+  "models": {
+    "multinomial_nb": {
+      "alpha": 0.6
+    },
+    "logistic_regression": {
+      "C": 1.5,
+      "max_iter": 2000
+    }
+  }
+}
