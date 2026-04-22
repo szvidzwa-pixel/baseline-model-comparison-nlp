@@ -137,8 +137,8 @@ baseline-model-comparison-nlp/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
-cd <YOUR_LOCAL_REPO_FOLDER>
+git clone git@github.com:szvidzwa-pixel/baseline-model-comparison-nlp.git
+cd baseline-model-comparison-nlp
 ```
 
 ### 2. Create and activate a virtual environment
@@ -183,8 +183,8 @@ Both commands execute the same default end-to-end workflow.
 This is the core command sequence a reviewer can run from a clean machine:
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
-cd <YOUR_LOCAL_REPO_FOLDER>
+git clone git@github.com:szvidzwa-pixel/baseline-model-comparison-nlp.git
+cd baseline-model-comparison-nlp
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
@@ -340,5 +340,5 @@ For a short narrative summary suitable for portfolio context, see [reports/proje
 Replace this placeholder after the repository is published:
 
 ```text
-<YOUR_PUBLIC_GITHUB_REPO_URL>
+https://github.com/szvidzwa-pixel/baseline-model-comparison-nlp
 ```
