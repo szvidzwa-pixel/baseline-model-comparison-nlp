@@ -202,6 +202,18 @@ Expected outcome:
 - the best model is saved to `outputs/model/best_model.joblib`
 - the `predict` command returns a spam-like label for the first example and a ham-like label for the second
 
+## One-line Reproducible Run
+
+```bash
+git clone git@github.com:szvidzwa-pixel/baseline-model-comparison-nlp.git ; cd baseline-model-comparison-nlp ; pip install -r requirements.txt ; python run_end_to_end.py
+```
+
+Recommended virtual-environment version:
+
+```bash
+git clone git@github.com:szvidzwa-pixel/baseline-model-comparison-nlp.git ; cd baseline-model-comparison-nlp ; python3 -m venv .venv ; source .venv/bin/activate ; pip install -r requirements.txt ; python run_end_to_end.py
+```
+
 ## CLI usage
 
 ### Run the full workflow
@@ -337,8 +349,4 @@ For a short narrative summary suitable for portfolio context, see [reports/proje
 
 ## Public repository URL
 
-Replace this placeholder after the repository is published:
-
-```text
-https://github.com/szvidzwa-pixel/baseline-model-comparison-nlp
-```
+`https://github.com/szvidzwa-pixel/baseline-model-comparison-nlp`
